@@ -1,0 +1,11 @@
+name = "hemo-agent"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hemo-agent-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
