@@ -8,4 +8,4 @@ binding = "AI"
 [[d1_databases]]
 binding = "DB"
 database_name = "hemo-agent-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "9614a753-42b6-467a-a033-9c39428fb4a2"
